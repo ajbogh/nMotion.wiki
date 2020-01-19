@@ -1,3 +1,3 @@
 Welcome to the nMotion wiki!
 
-[[images/Motion Debug Example.png]]
+[[images/Motion%20Debug%20Example.png]]
