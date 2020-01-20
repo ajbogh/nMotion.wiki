@@ -12,3 +12,7 @@ nMotion includes a debug mode to visualize how the motion detection system "sees
 
 ![Motion Detection Debugger](https://raw.githubusercontent.com/ajbogh/nMotion/master/wiki_resources/images/Motion%20Debug%20Example.png)
 _nMotion in debug mode showing the motion interface_
+
+
+![Motion Detection Debugger](https://raw.githubusercontent.com/ajbogh/nMotion/master/wiki_resources/images/Motion%20Debug.gif)
+_nMotion in debug mode_
