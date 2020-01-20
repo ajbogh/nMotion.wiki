@@ -16,6 +16,4 @@ To mitigate date differences with timezones, all video filenames use UTC, or Gre
 
 An example folder structure is shown below.
 
-[[https://raw.githubusercontent.com/ajbogh/nMotion/master/wiki_resources/images/Motion%20Folder%20Structure.gif|Folder Structure]]
-
 ![Folder Structure](https://raw.githubusercontent.com/ajbogh/nMotion/master/wiki_resources/images/Motion%20Folder%20Structure.gif)]
