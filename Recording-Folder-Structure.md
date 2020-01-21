@@ -14,7 +14,7 @@ Under the camera folder will be the year, then the month, then a day folder. The
 
 To mitigate date differences with timezones, all video filenames use UTC, or Greenwich Mean Time. To calculate the recorded time, take the time of the filename and subtract or add however many hours offset your timezone is. For instance, if a video was recorded at 12:00:00 UTC, then in Pacific Standard Time it would be 04:00:00 PST. This is because PST is -8 hours from UTC.
 
-Regarding file sizes, you might notice in the video below that most videos are no more than 2.2MB in size. This is smaller than many video players due to FFMPEG's compression technology. This size may be higher depending on the camera's recording quality, or shorter if the video duration is shorter.
+Regarding file sizes, you might notice in the video below that most videos are no more than 2.2MB in size. This size may be higher, depending on the camera's recording quality, or lower if the video duration is shorter.
 
 An example folder structure is shown below.
 
